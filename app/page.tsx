@@ -1,0 +1,1 @@
+export default function Home(){return <main><p className="eyebrow">INVOICEFLOW / WORKSPACE</p><h1>Make every invoice count.</h1><p>Manage invoices, track approvals and understand your expenses.</p><section><h2>Development preview</h2><p>The invoice workflow is being implemented. AI extraction and billing are not connected.</p></section></main>}
